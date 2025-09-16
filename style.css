@@ -1,0 +1,473 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+body {
+    margin: 0%;
+    padding: 0%;
+    font-family: "Roboto";
+}
+
+* {
+    margin: 0%;
+    padding: 0%;
+}
+.carousel-caption h1 {
+    font-size: 54px;
+    color: white;
+
+}
+.carousel-caption p{
+    color: white;
+}
+
+h1 span {
+    color: gold;
+}
+
+.read {
+    border: 2px solid gold;
+    width: 14%;
+    height: 5vh;
+    background-color: gold;
+    border-radius: 2rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 20px;
+}
+
+.read a {
+    text-decoration: none;
+    color: black;
+}
+
+.marq {
+    background-color: rgb(71, 71, 71);
+    display: flex;
+    align-items: center;
+    padding: 18px;
+    color: white;
+    font-size: 24px;
+}
+
+.marq span {
+    background-color: blueviolet;
+    padding: 6px;
+    color: black;
+}
+
+.marq .wa {
+    background-color: brown;
+    padding: 6px;
+    color: black;
+}
+
+.marq .dz {
+    background-color: aqua;
+    padding: 6px;
+    color: black;
+}
+
+.main {
+    display: flex;
+    width: 100%;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    padding-top: 150px;
+    padding-bottom: 80px;
+    color: white;
+    gap: 20px;
+}
+
+.card1 {
+    background-image: url(1.jpg);
+    background-size: cover;
+    flex-basis: 300px;
+    height:fit-content;
+    background-position: center;
+
+}
+
+.card1 h2 {
+    margin-top: 240px;
+    line-height: 34px;
+    margin-left: 20px;
+    margin-right: 20px;
+}
+
+.card1 p {
+    margin-top: 14px;
+    line-height: 25px;
+    margin-left: 20px;
+    margin-right: 20px;
+}
+
+.card1 span {
+    background-color: red;
+    font-size: 24px;
+    display: flex;
+    justify-content: space-around;
+}
+
+.card2 {
+    background-image: url(2.jpg);
+    background-size: cover;
+    flex-basis: 300px;
+    height: fit-content;
+    background-position: center;
+}
+
+.card2 h2 {
+    margin-top: 240px;
+    line-height: 34px;
+    margin-left: 20px;
+    margin-right: 20px;
+}
+
+.card2 p {
+    margin-top: 14px;
+    line-height: 25px;
+    margin-left: 20px;
+    margin-right: 20px;
+}
+
+.card2 span {
+    background-color: greenyellow;
+    font-size: 24px;
+    display: flex;
+    justify-content: space-around;
+}
+
+.card3 {
+    background-image: url(3.jpg);
+    background-size: cover;
+    flex-basis: 300px;
+    height:fit-content;
+    background-position: center;
+}
+
+.card3 h2 {
+    margin-top: 240px;
+    line-height: 34px;
+    margin-left: 20px;
+    margin-right: 20px;
+}
+
+.card3 p {
+    margin-top: 14px;
+    line-height: 25px;
+    margin-left: 20px;
+    margin-right: 20px;
+}
+
+.card3 span {
+    background-color: purple;
+    font-size: 24px;
+    display: flex;
+    justify-content: space-around;
+}
+
+.card4 {
+    background-image: url(4.jpg);
+    background-size: cover;
+    flex-basis: 300px;
+    height: fit-content;
+    background-position: center;
+}
+
+.card4 h2 {
+    margin-top: 240px;
+    line-height: 34px;
+    margin-left: 20px;
+    margin-right: 20px;
+}
+
+.card4 p {
+    margin-top: 14px;
+    line-height: 25px;
+    margin-left: 20px;
+    margin-right: 20px;
+}
+
+.card4 span {
+    background-color: lightslategrey;
+    font-size: 24px;
+    display: flex;
+    justify-content: space-around;
+}
+
+.maincontainer {
+    background-color: rgb(218, 218, 218);
+    width: 100%;
+    height: 100vh;
+    background-image: url(recent-game-bg.png);
+    background-position: center;
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+    flex-wrap: wrap;
+}
+
+.box {
+    background-color: rgb(190, 204, 219);
+    height: fit-content;
+    width: 25%;
+    line-height: 40px;
+    padding: 24px;
+    border-radius: 0.5rem;
+    transition-duration: 2s;
+    transition-property: all;
+    transition-timing-function: ease-in;
+    transition-delay: 0.3s;
+}
+.box:hover{
+    transform: scale(1.1);
+}
+
+.box h1 {
+    color: white;
+}
+
+.box p {
+    color: rgb(73, 68, 68);
+}
+
+.d1 {
+    padding-top: 7px;
+    padding-bottom: 7px;
+    padding-right: 12px;
+    padding-left: 12px;
+    line-height: 100px;
+    background-color: brown;
+}
+
+.d2 {
+    padding-top: 7px;
+    padding-bottom: 7px;
+    padding-right: 12px;
+    padding-left: 12px;
+    line-height: 100px;
+    background-color: purple;
+}
+
+.d3 {
+    padding-top: 7px;
+    padding-bottom: 7px;
+    padding-right: 12px;
+    padding-left: 12px;
+    line-height: 100px;
+    background-color: orange;
+}
+.maincontainer2{
+    display: flex;
+    align-items: center;
+    justify-content:center ;
+    background-image: url(pattern.jpg);
+    height: 65vh;
+    gap: 35px;
+    /* flex-wrap: wrap; */
+}
+.tr{
+    width: 22%;
+    height:fit-content;
+    background-color: rgb(29, 28, 28);
+    padding-bottom: 12px;
+    text-align: center;
+    
+}
+.tr span{
+    background-color: goldenrod;
+    padding: 5px;
+}
+.tr li{
+    list-style: none;
+    color: gray;
+    line-height: 25px;
+}
+.tr b{
+    color:white;
+}
+.tr h1{
+    color: gold;
+    line-height: 65px;
+    text-align: center;
+}
+.maincontainer3{
+    background-image: url(review-bg.jpg);
+    background-position: right;
+    width: 100%;
+    height: 90vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+.cards{
+    width: 300px;
+    text-align: center;
+}
+.cards p{
+    line-height: 30px;
+}
+/* for tablet */
+@media (max-width:480px){
+     .main{
+        height: fit-content;
+        width: 100%;
+        background-position: center;
+    }
+    .read{
+        width: fit-content;
+    }
+    .card1{
+        height: fit-content;
+    }
+    .card2{
+        height: fit-content;
+    }
+    .card3{
+        height: fit-content;
+    }
+    .card4{
+        height: fit-content;
+    }
+    .maincontainer{
+        height: fit-content;
+        gap: 30px;
+        background-image: none;
+        width: fit-content;
+    }
+    .box{
+        height: fit-content;
+        width: fit-content;
+    }
+    .maincontainer2{
+        height: fit-content;
+        margin-bottom: 20px;
+        /* flex-direction: column; */
+    }
+    .card{
+        height: fit-content;
+        width: auto;
+    }
+    .maincontainer3{
+        height: fit-content;
+        gap: 20px;
+        background-image: none;
+        flex-wrap: wrap;
+    }
+    .cards{
+        height: fit-content;
+        width: fit-content;
+    }
+}
+/* for mobile */
+@media (max-width:768px){
+     .main{
+        height: fit-content;
+        width: 100%;
+        background-position: center;
+    }
+    .read{
+        width: fit-content;
+    }
+    .card1{
+        height: fit-content;
+    }
+    .card2{
+        height: fit-content;
+    }
+    .card3{
+        height: fit-content;
+    }
+    .card4{
+        height: fit-content;
+    }
+    .maincontainer{
+        height: fit-content;
+        gap: 30px;
+        background-image: none;
+        width: fit-content;
+    }
+    .box{
+        height: fit-content;
+        width: fit-content;
+    }
+    .maincontainer2{
+        height: fit-content;
+        margin-bottom: 20px;
+        flex-direction: column;
+    }
+    .tr{
+        height: fit-content;
+        width: auto;
+    }
+    .maincontainer3{
+        height: fit-content;
+        gap: 20px;
+        background-image: none;
+        flex-wrap: wrap;
+    }
+    .cards{
+        height: fit-content;
+        width: fit-content;
+    }
+}
+/* for laptop */
+@media (max-width:1560px){
+    body{
+        width: 100%;
+    }
+    .main{
+        height: fit-content;
+        width: 100%;
+        background-position: center;
+    }
+    .read{
+        width: fit-content;
+    }
+    .card1{
+        height: fit-content;
+    }
+    .card2{
+        height: fit-content;
+    }
+    .card3{
+        height: fit-content;
+    }
+    .card4{
+        height: fit-content;
+    }
+    .maincontainer{
+        height: fit-content;
+        gap: 30px;
+        background-image: none;
+        width: fit-content;
+    }
+    .box{
+        height: fit-content;
+        width: fit-content;
+    }
+    .maincontainer2{
+        height: fit-content;
+        margin-bottom: 20px;
+        flex-direction: column;
+    }
+    .card{
+        height: fit-content;
+        width: auto;
+    }
+    .maincontainer3{
+        height: fit-content;
+        gap: 20px;
+        background-image: none;
+        /* flex-wrap: wrap; */
+    }
+    .cards{
+        height: fit-content;
+        width: fit-content;
+    }
+}
